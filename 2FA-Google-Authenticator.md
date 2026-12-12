@@ -57,6 +57,7 @@ sudo nano /etc/pam.d/sshd
 
 Add this line **at the top** of the file:
 ```
+auth [success=1 default=ignore] pam_succeed_if.so user = shankarbhola
 auth required pam_google_authenticator.so
 ```
 
