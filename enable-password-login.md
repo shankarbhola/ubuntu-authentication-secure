@@ -24,3 +24,13 @@ sudo passwd root
 ```bash
 sudo systemctl restart ssh
 ```
+## Step 5: Create user
+
+```bash
+sudo adduser shankarbhola
+```
+
+## Step 6: Give root (sudo) access
+```bash
+sudo usermod -aG sudo shankarbhola
+```
